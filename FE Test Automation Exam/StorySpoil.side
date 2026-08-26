@@ -1,0 +1,389 @@
+{
+  "id": "f7ec0847-0c8d-4690-aabc-168f4466ec63",
+  "version": "2.0",
+  "name": "StorySpoil",
+  "url": "http://144.91.123.158:100",
+  "tests": [{
+    "id": "06c72ef5-192a-4e4e-ac9d-889840c2c510",
+    "name": "01.Home Page Navigation Test ",
+    "commands": [{
+      "id": "c9e5fbe3-b00f-4ce6-a73d-80be97d8ed06",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c3af3c72-6eda-43fb-bf03-b7542ce9aeaa",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1880x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "18c8830d-1791-436f-9ab9-6db5c4df786d",
+      "comment": "",
+      "command": "verifyTitle",
+      "target": "Home Page - StorySpoil.WebApp",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f779c0f1-5357-4c1b-95e7-efec4e7d85db",
+      "comment": "",
+      "command": "verifyText",
+      "target": "linkText=SIGN UP",
+      "targets": [],
+      "value": "SIGN UP"
+    }, {
+      "id": "8bd2ae14-94ad-4571-b582-ef63bd31015b",
+      "comment": "",
+      "command": "verifyText",
+      "target": "linkText=LOG IN",
+      "targets": [],
+      "value": "LOG IN"
+    }, {
+      "id": "1f0a9714-29cc-4eb1-a758-a5003608f94b",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "f03e8899-1842-4f4e-a874-83db98ec574d",
+    "name": "02.Log In Test",
+    "commands": [{
+      "id": "7b73e15d-4c28-47af-a50e-a717fefe28b0",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "13685b08-5fcc-4eb8-8633-6ef89d698241",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1885x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "102d63da-af6d-49eb-85f5-a38d33845b7b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.nav-item:nth-child(2) > .nav-link",
+      "targets": [
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Log In')]", "xpath:link"],
+        ["xpath=//div[@id='navbarResponsive']/ul/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/User/Login')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "349592ed-0e6c-4903-8510-361dcd52b278",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=Username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0d52ba84-65dc-476e-9562-03ecbf4b2241",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=Username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5927f78c-161c-4fb1-9cdb-8b628b9a3f20",
+      "comment": "",
+      "command": "type",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=Username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Stefan"
+    }, {
+      "id": "15d602fb-c439-4875-9461-e24fee8a6f2d",
+      "comment": "",
+      "command": "click",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=Password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7746c7d7-b22e-46ff-8bb4-de842544d275",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=Password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "stef123"
+    }, {
+      "id": "3b3f77a3-09b5-4f03-b7d2-52da65172fa3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "213450ac-397a-4349-9c60-3bb161c4770e",
+      "comment": "",
+      "command": "verifyText",
+      "target": "linkText=CREATE SPOILER",
+      "targets": [],
+      "value": "CREATE SPOILER"
+    }, {
+      "id": "b80a0788-57df-4080-bc0c-46a2429e558b",
+      "comment": "",
+      "command": "verifyText",
+      "target": "linkText=LOGOUT",
+      "targets": [],
+      "value": "LOGOUT"
+    }, {
+      "id": "03c7562e-e8f3-455b-ab0d-ddfdf42630ac",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "css=svg.fa-user",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e52c0858-8bfb-4273-a26f-cbb15b486092",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=h2",
+      "targets": [],
+      "value": "Welcome, Stefan!"
+    }, {
+      "id": "bb845d1c-9f36-4379-920e-0d108485b155",
+      "comment": "",
+      "command": "click",
+      "target": "css=.nav-item:nth-child(2) > .nav-link",
+      "targets": [
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Logout')]", "xpath:link"],
+        ["xpath=//div[@id='navbarResponsive']/ul/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/User/Logout')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "766e4c50-9fb2-4b8c-b43f-df777a6990bd",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=h2",
+      "targets": [],
+      "value": "Share your spoilers responsibly and kindle the love for storytelling."
+    }, {
+      "id": "6d00e748-e4be-4794-b778-c5cc0272f1bd",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "e299d99e-a070-43a8-8c33-284bffdfc3e1",
+    "name": "03.Profile Details Test",
+    "commands": [{
+      "id": "2fdc21e7-95e5-42a5-9942-a6a0049abc72",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0a41e641-bb34-4308-937b-339a9f05dc6a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1885x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "788d20af-035a-4016-904e-0833ba52c612",
+      "comment": "",
+      "command": "click",
+      "target": "css=.nav-item:nth-child(2) > .nav-link",
+      "targets": [
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Log In')]", "xpath:link"],
+        ["xpath=//div[@id='navbarResponsive']/ul/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/User/Login')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "caad3679-0f61-4449-ab39-416735d69ce9",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=Username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "61de7664-8b84-43c3-8157-409be44038cd",
+      "comment": "",
+      "command": "type",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=Username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Stefan"
+    }, {
+      "id": "7e713b84-38b8-4cce-86c0-e95301246c5e",
+      "comment": "",
+      "command": "click",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=Password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "44050831-440a-4082-be52-bc8c5fc6078e",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=Password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "stef123"
+    }, {
+      "id": "69a39106-1997-499f-9636-5124a9c79402",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//body[@id='page-top']/section/div/div/div/div/div/div/div/form/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c27d3546-554a-4a70-9efb-33148129526d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-user > path",
+      "targets": [
+        ["css=.fa-user > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7d277722-424e-48af-a751-84e883a79949",
+      "comment": "",
+      "command": "verifyText",
+      "target": "xpath=//p[text()='Full Name']/following::p[1]",
+      "targets": [],
+      "value": "Stefan Evelinov Djigaliev"
+    }, {
+      "id": "0af32b5e-5f22-4651-ac40-6a9c1e71a6d3",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.card-body > .row:nth-child(3) .col-sm-9 p",
+      "targets": [],
+      "value": "stef123@abv.bg"
+    }, {
+      "id": "32c79a05-69ea-4a23-b8e0-e6974b230b78",
+      "comment": "",
+      "command": "verifyText",
+      "target": "//*[@id=\"page-top\"]/section/div/div/div[2]/div[2]/div/div/div/p[2]",
+      "targets": [],
+      "value": "You haven't written anything about yourself..."
+    }, {
+      "id": "e7959215-697b-4b88-b4d7-675b9fd5eafc",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Logout",
+      "targets": [
+        ["linkText=Logout", "linkText"],
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Logout')]", "xpath:link"],
+        ["xpath=//div[@id='navbarResponsive']/ul/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/User/Logout')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Logout')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d5472b6d-ff2b-4170-85c2-28eb73ea27e5",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=h2",
+      "targets": [],
+      "value": "Share your spoilers responsibly and kindle the love for storytelling."
+    }, {
+      "id": "78b0eeed-d9b4-4697-8171-6ad2d8b6d7ae",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "0ddcc6c9-dd9d-443c-a227-84fd0dbafe97",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["06c72ef5-192a-4e4e-ac9d-889840c2c510"]
+  }],
+  "urls": ["http://144.91.123.158:100/"],
+  "plugins": []
+}
